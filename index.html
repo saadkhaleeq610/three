@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova Pro — Wireless Headphones</title>
+  <link rel="stylesheet" href="/src/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <canvas id="webgl"></canvas>
+
+  <!-- Top Nav -->
+  <header id="top-nav">
+    <div class="logo">NOVA<span>PRO</span></div>
+    <nav class="nav-links">
+      <a href="#hero" class="active">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#exploded">Components</a>
+      <a href="#customize">Customize</a>
+    </nav>
+  </header>
+
+  <!-- Scroll Sections -->
+  <main id="scroll-container">
+
+    <!-- Hero -->
+    <section id="hero" class="section" data-view="hero">
+      <div class="section-content hero-content">
+        <p class="eyebrow">Introducing</p>
+        <h1>Nova Pro</h1>
+        <p class="hero-tagline">Wireless Over-Ear Headphones</p>
+        <p class="hero-desc">Immersive sound meets premium comfort. 40mm custom drivers, adaptive noise cancellation, and 60-hour battery life — engineered for those who demand the extraordinary.</p>
+        <div class="hero-price">
+          <span class="price">$349</span>
+          <button class="btn-primary">Pre-Order Now</button>
+        </div>
+        <p class="scroll-hint">Scroll to explore &#8595;</p>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section" data-view="side">
+      <div class="section-content features-content">
+        <p class="eyebrow">Engineered Sound</p>
+        <h2>Hear Every Detail</h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <div class="feature-icon">&#9835;</div>
+            <h3>40mm Drivers</h3>
+            <p>Custom-tuned neodymium drivers deliver rich bass, crystal mids, and sparkling highs across the full 20Hz–40kHz range.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">&#9832;</div>
+            <h3>Adaptive ANC</h3>
+            <p>AI-powered noise cancellation adapts in real-time to your environment — from busy offices to airplane cabins.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">&#9889;</div>
+            <h3>60-Hour Battery</h3>
+            <p>Industry-leading battery life. 10 minutes of USB-C fast charging gives you 5 hours of playback.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">&#9729;</div>
+            <h3>Featherlight 230g</h3>
+            <p>Aerospace-grade aluminum headband with memory-foam cushions — designed for all-day comfort.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exploded View -->
+    <section id="exploded" class="section" data-view="exploded">
+      <div class="section-content exploded-content">
+        <p class="eyebrow">Inside the Nova Pro</p>
+        <h2>Every Component, Perfected</h2>
+        <p class="exploded-desc">Click on any component to learn more about the engineering behind it.</p>
+        <div id="component-info" class="component-info hidden">
+          <h3 id="comp-name"></h3>
+          <p id="comp-desc"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customize -->
+    <section id="customize" class="section" data-view="customize">
+      <div class="section-content customize-content">
+        <p class="eyebrow">Make It Yours</p>
+        <h2>Choose Your Color</h2>
+        <div class="color-picker">
+          <button class="color-swatch active" data-color="midnight" style="background: #1a1a2e;" title="Midnight Black"></button>
+          <button class="color-swatch" data-color="silver" style="background: #c0c0c8;" title="Arctic Silver"></button>
+          <button class="color-swatch" data-color="navy" style="background: #1b3a5c;" title="Deep Navy"></button>
+          <button class="color-swatch" data-color="rose" style="background: #8b5e6b;" title="Dusty Rose"></button>
+          <button class="color-swatch" data-color="forest" style="background: #2d4a3e;" title="Forest Green"></button>
+        </div>
+        <p class="color-label" id="color-label">Midnight Black</p>
+        <div class="specs-grid">
+          <div class="spec"><span class="spec-label">Driver Size</span><span class="spec-value">40mm</span></div>
+          <div class="spec"><span class="spec-label">Frequency</span><span class="spec-value">20Hz — 40kHz</span></div>
+          <div class="spec"><span class="spec-label">Impedance</span><span class="spec-value">32 Ohm</span></div>
+          <div class="spec"><span class="spec-label">Battery</span><span class="spec-value">60 hours</span></div>
+          <div class="spec"><span class="spec-label">Weight</span><span class="spec-value">230g</span></div>
+          <div class="spec"><span class="spec-label">Connectivity</span><span class="spec-value">BT 5.3 / USB-C</span></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
